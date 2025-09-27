@@ -1,0 +1,9 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import LearningContent from '@/components/LearningContent';
+import { cppLearningContent } from '@/data/cpp-lessons';
+---
+
+<BaseLayout title="Practice C++ - CodePractice">
+  <LearningContent sections={cppLearningContent} client:load />
+</BaseLayout>
